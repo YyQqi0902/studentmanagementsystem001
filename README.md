@@ -1,0 +1,2 @@
+# studentmanagementsystem001
+用c语言实现的简易学生信息管理系统，使用TXT文件进行数据储存与续写
